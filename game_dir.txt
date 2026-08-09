@@ -1,1 +1,1 @@
-/home/mmiah/.steam/debian-installation/steamapps/common/Gang Beasts
+/mnt/system/SteamLibrary/steamapps/common/Gang Beasts
